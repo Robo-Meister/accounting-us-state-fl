@@ -1,0 +1,30 @@
+{
+  "stateProfile": {
+    "stateCode": "FL",
+    "stateName": "Florida",
+    "defaultTimezone": "America/New_York"
+  },
+  "stateComplianceChecklist": [
+    "confirm_entity_registration",
+    "review_state_tax_accounts",
+    "apply_annual_report_due_date_rules",
+    "collect_state_filing_artifacts",
+    "clear_state_notice_queue"
+  ],
+  "stateTasks": {
+    "annualReport": "annual_report_due_may_1_with_multistage_reminders",
+    "licenseRenewals": []
+  },
+  "stateTaxComplianceMetadata": {
+    "corporateIncomeTax": "fl_corporate_income_tax_profile_v1",
+    "salesAndUseTax": "fl_sales_use_tax_profile_v1",
+    "stateReturns": [
+      "annual_report_and_tax_notice_packet"
+    ]
+  },
+  "supportLevel": "state_pilot_rollout",
+  "automationArtifacts": {
+    "annualReportDueDateRules": "workflows/annual_report_due_date_rules.json",
+    "stateTaxNoticeHandlingAutomations": "workflows/state_tax_notice_handling_automations.json"
+  }
+}

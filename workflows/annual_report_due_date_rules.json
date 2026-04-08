@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "rulesetKey": "fl_annual_report_due_date_rules_v1",
+  "defaultDueDate": "05-01",
+  "lateWindowStart": "05-02",
+  "reminderOffsetsDays": [
+    60,
+    30,
+    14,
+    7,
+    1
+  ],
+  "holidayHandling": "next_business_day_if_state_office_closed"
+}

@@ -1,0 +1,28 @@
+{
+  "channel": "apps",
+  "id": "accounting-us-state-fl",
+  "key": "accounting-us-state-fl",
+  "name": "accounting-us-state-fl",
+  "title": "U.S. Florida Accounting",
+  "version": "0.2.0",
+  "type": "module",
+  "entry": "manifest.json",
+  "description": "U.S. state accounting/compliance overlay package for Florida.",
+  "tags": [
+    "accounting",
+    "us",
+    "state",
+    "fl"
+  ],
+  "dependencies": [
+    "accounting-us-federal"
+  ],
+  "files": [
+    "manifest.json",
+    "config/state.config.json",
+    "README.md",
+    "TODO.md",
+    "workflows/annual_report_due_date_rules.json",
+    "workflows/state_tax_notice_handling_automations.json"
+  ]
+}

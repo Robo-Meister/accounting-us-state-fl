@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "automationKey": "fl_state_tax_notice_handling_automations_v1",
+  "noticeTypes": [
+    "annual_report_non_filing_notice",
+    "state_tax_balance_due",
+    "registration_deficiency_notice"
+  ],
+  "routingRules": [
+    "assign_primary_state_reviewer",
+    "escalate_after_24h_if_unacknowledged",
+    "require_resolution_memo_for_penalty_notices"
+  ],
+  "sla": "1_business_day"
+}

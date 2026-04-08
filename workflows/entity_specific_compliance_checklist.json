@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "checklistKey": "fl_entity_specific_compliance_checklist_v1",
+  "profiles": [
+    {
+      "entityType": "llc",
+      "items": [
+        "annual_report_filing_status_check",
+        "registered_agent_active_confirmation",
+        "sunbiz_record_consistency_check"
+      ]
+    },
+    {
+      "entityType": "corporation",
+      "items": [
+        "officer_director_registry_verification",
+        "corporate_annual_report_due_date_precheck",
+        "state_notice_inbox_clearance"
+      ]
+    },
+    {
+      "entityType": "nonprofit",
+      "items": [
+        "charitable_registration_alignment_check",
+        "annual_report_due_date_and_fee_verification",
+        "registered_agent_and_mailing_address_reconciliation"
+      ]
+    }
+  ],
+  "ownerRole": "state_compliance_reviewer"
+}

@@ -1,0 +1,36 @@
+{
+  "packageName": "accounting-us-state-fl",
+  "displayName": "U.S. Florida Accounting",
+  "version": "0.2.0",
+  "scope": "state",
+  "countryCode": "US",
+  "stateCode": "FL",
+  "description": "Florida starter package for state accounting/compliance overlays.",
+  "dependsOn": [
+    "accounting-us-federal"
+  ],
+  "maturity": "mvp-basic",
+  "exports": {
+    "config": "config/state.config.json",
+    "todo": "TODO.md",
+    "annualReportDueDateRules": "workflows/annual_report_due_date_rules.json",
+    "stateTaxNoticeHandlingAutomations": "workflows/state_tax_notice_handling_automations.json",
+    "entitySpecificComplianceChecklist": "workflows/entity_specific_compliance_checklist.json",
+    "pilotAcceptanceChecklist": "workflows/pilot_acceptance_checklist.json"
+  },
+  "storeMetadata": {
+    "storeTitle": "U.S. Florida Accounting",
+    "storeSummary": "Florida state overlay starter for annual report and state tax workflow extensions.",
+    "jurisdictionScope": "US/state/FL",
+    "subscriptionRelation": "Requires accounting-us federal path and Florida state add-on.",
+    "includedCapabilities": [
+      "state_registration_profile",
+      "state_checklist_placeholders",
+      "state_filing_support"
+    ],
+    "roadmapTodo": [
+      "florida filing calendar localization"
+    ]
+  },
+  "rolloutStatus": "pilot_in_rollout"
+}

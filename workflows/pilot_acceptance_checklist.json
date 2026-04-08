@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "checklistKey": "fl_pilot_acceptance_checklist_v1",
+  "acceptanceAreas": [
+    "due_date_rule_execution",
+    "reminder_delivery_audit",
+    "late_window_escalation_verification"
+  ],
+  "requiredApprovals": [
+    "state_program_owner",
+    "implementation_partner",
+    "finance_controller"
+  ],
+  "exitCriteria": [
+    "two_reporting_cycles_without_p1_issues",
+    "all_reminder_offsets_triggered_as_expected",
+    "runbook_updated_and_published"
+  ]
+}
